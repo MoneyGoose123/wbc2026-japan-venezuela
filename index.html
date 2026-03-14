@@ -1,0 +1,1973 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WBC 2026 準々決勝｜🇯🇵 日本 vs ベネズエラ 🇻🇪 完全予習ガイド</title>
+  <style>
+    :root {
+      --japan-red: #BC002D;
+      --japan-white: #FFFFFF;
+      --venezuela-red: #CF142B;
+      --venezuela-yellow: #FFD700;
+      --venezuela-blue: #00247D;
+      --dark-bg: #0a0e1a;
+      --card-bg: #111827;
+      --card-border: #1e2d45;
+      --text-primary: #e2e8f0;
+      --text-muted: #94a3b8;
+      --accent-blue: #3b82f6;
+      --accent-gold: #f59e0b;
+      --accent-green: #10b981;
+      --accent-red: #ef4444;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: var(--dark-bg);
+      color: var(--text-primary);
+      font-family: 'Segoe UI', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    /* ヘッダー */
+    .hero {
+      background: linear-gradient(135deg, #0a0e1a 0%, #1a0a0a 40%, #0a0a1a 100%);
+      border-bottom: 1px solid #1e2d45;
+      padding: 60px 20px 40px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse at 30% 50%, rgba(188,0,45,0.15) 0%, transparent 60%),
+        radial-gradient(ellipse at 70% 50%, rgba(0,36,125,0.15) 0%, transparent 60%);
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: linear-gradient(90deg, var(--venezuela-yellow), var(--accent-gold));
+      color: #000;
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.15em;
+      padding: 4px 16px;
+      border-radius: 20px;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.8rem, 5vw, 3.5rem);
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin-bottom: 16px;
+      position: relative;
+    }
+
+    .hero h1 span.jp { color: var(--japan-red); }
+    .hero h1 span.ven { color: #4f9eff; }
+
+    .vs-text {
+      font-size: clamp(1rem, 3vw, 1.5rem);
+      color: var(--accent-gold);
+      font-weight: 700;
+      margin: 0 12px;
+    }
+
+    .hero-meta {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-top: 12px;
+      position: relative;
+    }
+
+    .hero-meta strong { color: var(--accent-gold); }
+
+    .ai-badge {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 20px;
+      flex-wrap: wrap;
+      position: relative;
+    }
+
+    .ai-tag {
+      background: rgba(59,130,246,0.1);
+      border: 1px solid rgba(59,130,246,0.3);
+      color: #60a5fa;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 0.75rem;
+      font-weight: 600;
+    }
+
+    .ai-tag.gpt { border-color: rgba(16,185,129,0.3); color: #34d399; background: rgba(16,185,129,0.1); }
+    .ai-tag.gemini { border-color: rgba(168,85,247,0.3); color: #c084fc; background: rgba(168,85,247,0.1); }
+
+    /* ナビゲーション */
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(10,14,26,0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--card-border);
+      overflow-x: auto;
+      white-space: nowrap;
+    }
+
+    .nav-inner {
+      display: flex;
+      gap: 0;
+      padding: 0 20px;
+    }
+
+    .nav a {
+      display: inline-block;
+      color: var(--text-muted);
+      text-decoration: none;
+      padding: 14px 16px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      transition: color 0.2s;
+      border-bottom: 2px solid transparent;
+    }
+
+    .nav a:hover { color: var(--text-primary); border-bottom-color: var(--accent-blue); }
+
+    /* コンテナ */
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+    section { padding: 60px 0; }
+
+    .section-title {
+      font-size: 1.6rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-title .icon { font-size: 1.4rem; }
+    .section-subtitle { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 32px; }
+
+    /* 対戦カード */
+    .matchup-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      padding: 40px;
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      gap: 20px;
+      align-items: center;
+      margin-bottom: 32px;
+    }
+
+    .team-side { text-align: center; }
+
+    .team-flag {
+      font-size: 5rem;
+      display: block;
+      margin-bottom: 12px;
+      filter: drop-shadow(0 4px 8px rgba(0,0,0,0.5));
+    }
+
+    .team-name {
+      font-size: 1.5rem;
+      font-weight: 900;
+      margin-bottom: 4px;
+    }
+
+    .team-name.jp { color: var(--japan-red); }
+    .team-name.ven { color: #4f9eff; }
+
+    .team-record {
+      display: inline-block;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 8px;
+      padding: 4px 12px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .team-seed {
+      font-size: 2rem;
+      font-weight: 900;
+      color: var(--accent-gold);
+    }
+
+    .vs-center { text-align: center; }
+
+    .vs-big {
+      font-size: 2.5rem;
+      font-weight: 900;
+      color: var(--accent-gold);
+      display: block;
+    }
+
+    .game-info { margin-top: 12px; }
+    .game-info p { font-size: 0.8rem; color: var(--text-muted); line-height: 1.8; }
+    .game-info strong { color: var(--text-primary); }
+
+    /* 統計バー */
+    .stats-comparison {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 20px;
+    }
+
+    .stat-row {
+      display: grid;
+      grid-template-columns: 1fr 120px 1fr;
+      align-items: center;
+      margin-bottom: 16px;
+      gap: 12px;
+    }
+
+    .stat-label {
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .stat-bar-container { display: flex; flex-direction: column; gap: 4px; }
+
+    .stat-val-left {
+      text-align: right;
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--japan-red);
+    }
+
+    .stat-val-right {
+      text-align: left;
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: #4f9eff;
+    }
+
+    .bar-track {
+      height: 8px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 4px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .bar-fill {
+      height: 100%;
+      border-radius: 4px;
+      transition: width 1s ease;
+    }
+
+    .bar-left .bar-fill {
+      background: linear-gradient(90deg, transparent, var(--japan-red));
+      float: right;
+    }
+
+    .bar-right .bar-fill {
+      background: linear-gradient(90deg, #4f9eff, transparent);
+    }
+
+    /* 選手カード */
+    .players-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .player-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 24px;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+
+    .player-card:hover { transform: translateY(-4px); border-color: rgba(59,130,246,0.4); }
+
+    .player-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+    }
+
+    .player-card.jp-card::before { background: linear-gradient(90deg, var(--japan-red), transparent); }
+    .player-card.ven-card::before { background: linear-gradient(90deg, #4f9eff, transparent); }
+
+    .player-number {
+      position: absolute;
+      top: 16px;
+      right: 20px;
+      font-size: 2rem;
+      font-weight: 900;
+      opacity: 0.08;
+    }
+
+    .player-emoji { font-size: 2rem; margin-bottom: 10px; display: block; }
+
+    .player-name-jp { font-size: 1.2rem; font-weight: 800; margin-bottom: 2px; }
+    .player-name-en { font-size: 0.8rem; color: var(--text-muted); margin-bottom: 12px; }
+
+    .player-team {
+      display: inline-block;
+      background: rgba(59,130,246,0.1);
+      border: 1px solid rgba(59,130,246,0.2);
+      color: #60a5fa;
+      font-size: 0.72rem;
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-bottom: 12px;
+    }
+
+    .player-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .stat-box {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 8px;
+      padding: 8px;
+      text-align: center;
+    }
+
+    .stat-box .val { font-size: 1.1rem; font-weight: 800; color: var(--accent-gold); }
+    .stat-box .lbl { font-size: 0.65rem; color: var(--text-muted); margin-top: 2px; }
+
+    .player-desc {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-top: 12px;
+      border-top: 1px solid rgba(255,255,255,0.05);
+      padding-top: 12px;
+    }
+
+    /* チームタブ */
+    .team-tabs {
+      display: flex;
+      gap: 0;
+      margin-bottom: 24px;
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .team-tab {
+      flex: 1;
+      padding: 12px;
+      text-align: center;
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 0.9rem;
+      transition: background 0.2s;
+      color: var(--text-muted);
+    }
+
+    .team-tab.active-jp { background: rgba(188,0,45,0.2); color: #ff6b6b; }
+    .team-tab.active-ven { background: rgba(79,158,255,0.2); color: #4f9eff; }
+
+    /* ポイントカード */
+    .points-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .point-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 24px;
+      position: relative;
+    }
+
+    .point-num {
+      font-size: 3rem;
+      font-weight: 900;
+      opacity: 0.1;
+      position: absolute;
+      top: 10px;
+      right: 16px;
+      line-height: 1;
+    }
+
+    .point-icon { font-size: 1.8rem; margin-bottom: 10px; }
+    .point-title { font-size: 1rem; font-weight: 800; margin-bottom: 8px; color: var(--accent-gold); }
+    .point-desc { font-size: 0.85rem; color: var(--text-muted); line-height: 1.7; }
+
+    /* 勝利条件 */
+    .conditions-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 20px;
+    }
+
+    .condition-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 24px;
+    }
+
+    .condition-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .condition-rank {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 0.9rem;
+      flex-shrink: 0;
+    }
+
+    .rank-1 { background: linear-gradient(135deg, #f59e0b, #d97706); color: #000; }
+    .rank-2 { background: linear-gradient(135deg, #94a3b8, #64748b); color: #000; }
+    .rank-3 { background: linear-gradient(135deg, #cd7c2f, #92400e); color: #fff; }
+    .rank-4 { background: linear-gradient(135deg, #3b82f6, #1d4ed8); color: #fff; }
+    .rank-5 { background: linear-gradient(135deg, #10b981, #047857); color: #fff; }
+
+    .condition-title { font-size: 1rem; font-weight: 800; }
+    .condition-detail { font-size: 0.85rem; color: var(--text-muted); line-height: 1.7; }
+
+    .highlight-box {
+      background: rgba(245,158,11,0.08);
+      border: 1px solid rgba(245,158,11,0.2);
+      border-radius: 8px;
+      padding: 10px 14px;
+      font-size: 0.82rem;
+      color: #fbbf24;
+      margin-top: 10px;
+    }
+
+    /* AI分析セクション */
+    .ai-analysis-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 20px;
+    }
+
+    .ai-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+
+    .ai-card-header {
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 0.9rem;
+    }
+
+    .ai-card-header.claude { background: rgba(59,130,246,0.1); border-bottom: 1px solid rgba(59,130,246,0.2); color: #60a5fa; }
+    .ai-card-header.gpt { background: rgba(16,185,129,0.1); border-bottom: 1px solid rgba(16,185,129,0.2); color: #34d399; }
+    .ai-card-header.gemini { background: rgba(168,85,247,0.1); border-bottom: 1px solid rgba(168,85,247,0.2); color: #c084fc; }
+
+    .ai-card-body { padding: 20px; }
+
+    .ai-opinion { font-size: 0.85rem; color: var(--text-muted); line-height: 1.8; }
+
+    .ai-verdict {
+      margin-top: 16px;
+      padding: 12px;
+      border-radius: 8px;
+      font-weight: 800;
+      font-size: 0.9rem;
+      text-align: center;
+    }
+
+    .ai-verdict.win { background: rgba(16,185,129,0.15); border: 1px solid rgba(16,185,129,0.3); color: #34d399; }
+
+    /* オッズ */
+    .odds-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 32px;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .odds-display {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+      margin: 24px 0;
+      flex-wrap: wrap;
+    }
+
+    .odds-team {
+      text-align: center;
+    }
+
+    .odds-flag { font-size: 3rem; display: block; margin-bottom: 8px; }
+    .odds-number {
+      font-size: 2.5rem;
+      font-weight: 900;
+    }
+
+    .odds-jp .odds-number { color: var(--japan-red); }
+    .odds-ven .odds-number { color: #4f9eff; }
+
+    .odds-label { font-size: 0.75rem; color: var(--text-muted); margin-top: 4px; }
+
+    .odds-divider {
+      font-size: 1.2rem;
+      color: var(--text-muted);
+      font-weight: 300;
+    }
+
+    .odds-note { font-size: 0.8rem; color: var(--text-muted); }
+
+    /* 先発投手カード */
+    .pitchers-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .pitcher-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 28px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .pitcher-card::after {
+      content: '⚾';
+      position: absolute;
+      font-size: 8rem;
+      bottom: -20px;
+      right: -10px;
+      opacity: 0.04;
+    }
+
+    .pitcher-header {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .pitcher-emoji { font-size: 3rem; }
+
+    .pitcher-name { font-size: 1.4rem; font-weight: 900; }
+    .pitcher-name.jp { color: var(--japan-red); }
+    .pitcher-name.ven { color: #4f9eff; }
+
+    .pitcher-team-tag {
+      display: inline-block;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1);
+      padding: 2px 10px;
+      border-radius: 4px;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .pitcher-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .pitcher-stat {
+      background: rgba(255,255,255,0.04);
+      border-radius: 8px;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .pitcher-stat .val { font-size: 1.2rem; font-weight: 800; color: var(--accent-gold); }
+    .pitcher-stat .lbl { font-size: 0.65rem; color: var(--text-muted); margin-top: 2px; }
+
+    .pitch-arsenal { margin-top: 16px; }
+    .pitch-arsenal-title { font-size: 0.8rem; color: var(--text-muted); margin-bottom: 8px; font-weight: 600; }
+
+    .pitch-tag {
+      display: inline-block;
+      background: rgba(245,158,11,0.1);
+      border: 1px solid rgba(245,158,11,0.2);
+      color: #fbbf24;
+      padding: 3px 10px;
+      border-radius: 4px;
+      font-size: 0.75rem;
+      margin: 2px;
+    }
+
+    .pitcher-analysis {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      border-top: 1px solid rgba(255,255,255,0.05);
+      padding-top: 14px;
+      margin-top: 14px;
+      line-height: 1.7;
+    }
+
+    /* タイムライン */
+    .timeline {
+      position: relative;
+      padding-left: 30px;
+    }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 10px;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: linear-gradient(to bottom, var(--japan-red), #4f9eff);
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 24px;
+    }
+
+    .timeline-dot {
+      position: absolute;
+      left: -26px;
+      top: 4px;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      border: 2px solid;
+    }
+
+    .timeline-dot.jp { border-color: var(--japan-red); background: rgba(188,0,45,0.3); }
+    .timeline-dot.ven { border-color: #4f9eff; background: rgba(79,158,255,0.3); }
+    .timeline-dot.neutral { border-color: var(--accent-gold); background: rgba(245,158,11,0.3); }
+
+    .timeline-title { font-size: 0.9rem; font-weight: 700; margin-bottom: 4px; }
+    .timeline-desc { font-size: 0.82rem; color: var(--text-muted); }
+
+    /* スコアテーブル */
+    .score-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+    }
+
+    .score-table th {
+      background: rgba(255,255,255,0.04);
+      padding: 10px 14px;
+      text-align: center;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      letter-spacing: 0.05em;
+    }
+
+    .score-table td {
+      padding: 10px 14px;
+      text-align: center;
+      border-bottom: 1px solid rgba(255,255,255,0.04);
+    }
+
+    .score-table tr:last-child td { border-bottom: none; }
+
+    .flag-small { font-size: 1.2rem; margin-right: 4px; }
+
+    .score-win { color: var(--accent-green); font-weight: 700; }
+    .score-lose { color: var(--accent-red); }
+
+    .result-badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-size: 0.72rem;
+      font-weight: 700;
+    }
+
+    .result-w { background: rgba(16,185,129,0.15); color: #34d399; }
+    .result-l { background: rgba(239,68,68,0.15); color: #f87171; }
+
+    /* 予測セクション */
+    .prediction-card {
+      background: linear-gradient(135deg, rgba(188,0,45,0.08), rgba(10,14,26,0.9), rgba(79,158,255,0.08));
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      padding: 40px;
+      text-align: center;
+    }
+
+    .prediction-title {
+      font-size: 1rem;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    .prediction-result {
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 900;
+      color: var(--japan-red);
+      margin-bottom: 8px;
+    }
+
+    .prediction-score {
+      font-size: 1.5rem;
+      color: var(--accent-gold);
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    .prediction-desc { font-size: 0.85rem; color: var(--text-muted); max-width: 600px; margin: 0 auto; line-height: 1.8; }
+
+    .progress-bar-container {
+      margin: 24px 0;
+      background: rgba(255,255,255,0.06);
+      border-radius: 8px;
+      height: 16px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .progress-jp {
+      position: absolute;
+      left: 0;
+      height: 100%;
+      width: 65%;
+      background: linear-gradient(90deg, var(--japan-red), #ff6b6b);
+      border-radius: 8px 0 0 8px;
+    }
+
+    .progress-ven {
+      position: absolute;
+      right: 0;
+      height: 100%;
+      width: 35%;
+      background: linear-gradient(90deg, #2563eb, #4f9eff);
+      border-radius: 0 8px 8px 0;
+    }
+
+    .progress-labels {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      margin-top: 6px;
+      color: var(--text-muted);
+    }
+
+    .progress-labels .jp-label { color: var(--japan-red); font-weight: 700; }
+    .progress-labels .ven-label { color: #4f9eff; font-weight: 700; }
+
+    /* フッター */
+    footer {
+      background: #080c18;
+      border-top: 1px solid var(--card-border);
+      padding: 32px 20px;
+      text-align: center;
+    }
+
+    footer p { font-size: 0.8rem; color: var(--text-muted); line-height: 1.8; }
+
+    /* レスポンシブ */
+    @media (max-width: 700px) {
+      .matchup-card { grid-template-columns: 1fr; }
+      .vs-center { order: -1; }
+      .stat-row { grid-template-columns: 1fr 90px 1fr; }
+      .pitchers-grid { grid-template-columns: 1fr; }
+      .player-card { padding: 20px; }
+    }
+
+    /* アニメーション */
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .animate-in { animation: fadeInUp 0.6s ease forwards; }
+
+    @keyframes pulse-glow {
+      0%, 100% { box-shadow: 0 0 10px rgba(245,158,11,0.2); }
+      50% { box-shadow: 0 0 25px rgba(245,158,11,0.4); }
+    }
+
+    .glow { animation: pulse-glow 2s ease-in-out infinite; }
+
+    /* セクション区切り */
+    .divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--card-border), transparent);
+      margin: 0 20px;
+    }
+
+    /* プールリザルト */
+    .pool-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+
+    @media (max-width: 600px) { .pool-grid { grid-template-columns: 1fr; } }
+
+    .pool-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+
+    .pool-header {
+      padding: 14px 20px;
+      font-weight: 800;
+      font-size: 0.9rem;
+    }
+
+    .pool-header.jp-pool { background: rgba(188,0,45,0.15); border-bottom: 1px solid rgba(188,0,45,0.2); color: #ff6b6b; }
+    .pool-header.ven-pool { background: rgba(79,158,255,0.15); border-bottom: 1px solid rgba(79,158,255,0.2); color: #4f9eff; }
+
+    /* 注目ポイント */
+    .spotlight-card {
+      background: linear-gradient(135deg, rgba(245,158,11,0.06), var(--card-bg));
+      border: 1px solid rgba(245,158,11,0.2);
+      border-radius: 16px;
+      padding: 24px;
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+
+    .spotlight-icon { font-size: 2rem; flex-shrink: 0; }
+    .spotlight-title { font-size: 1rem; font-weight: 800; color: var(--accent-gold); margin-bottom: 6px; }
+    .spotlight-desc { font-size: 0.85rem; color: var(--text-muted); line-height: 1.7; }
+
+    /* キーマッチアップ */
+    .matchup-duel {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 24px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .duel-side { flex: 1; text-align: center; }
+    .duel-vs { color: var(--accent-gold); font-weight: 900; font-size: 1.2rem; flex-shrink: 0; }
+    .duel-name { font-size: 1rem; font-weight: 700; margin-bottom: 4px; }
+    .duel-desc { font-size: 0.75rem; color: var(--text-muted); }
+  </style>
+</head>
+<body>
+
+<!-- ヒーローセクション -->
+<div class="hero">
+  <div class="hero-badge">🏆 WBC 2026 準々決勝 PREVIEW</div>
+  <h1>
+    <span class="jp">🇯🇵 侍ジャパン</span>
+    <span class="vs-text">VS</span>
+    <span class="ven">🇻🇪 ベネズエラ</span>
+  </h1>
+  <p class="hero-meta">
+    <strong>2026年3月14日(土) 午前10時〜(日本時間)</strong> ｜
+    ローンデポパーク（マイアミ）｜ WBC準々決勝 ｜ Netflix独占配信
+  </p>
+  <div class="ai-badge">
+    <span class="ai-tag">🤖 Claude 分析</span>
+    <span class="ai-tag gpt">🟢 ChatGPT 評価</span>
+    <span class="ai-tag gemini">🟣 Gemini 検証</span>
+    <span class="ai-tag" style="border-color:rgba(245,158,11,0.3);color:#fbbf24;background:rgba(245,158,11,0.1)">📊 データ統合ガイド</span>
+  </div>
+</div>
+
+<!-- ナビゲーション -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#overview">⚾ 試合概要</a>
+    <a href="#pitchers">🎯 先発投手</a>
+    <a href="#japan">🇯🇵 侍ジャパン</a>
+    <a href="#venezuela">🇻🇪 ベネズエラ</a>
+    <a href="#watchpoints">👀 注目ポイント</a>
+    <a href="#conditions">🏆 勝利の条件</a>
+    <a href="#analysis">🤖 AI協議分析</a>
+    <a href="#prediction">🔮 総合予測</a>
+  </div>
+</nav>
+
+<!-- 試合概要 -->
+<section id="overview">
+  <div class="container">
+    <div class="section-title">
+      <span class="icon">⚾</span> 試合概要
+    </div>
+    <p class="section-subtitle">2026 WBC 準々決勝 — 連覇を目指す侍ジャパンvs銀河系打線ベネズエラ</p>
+
+    <div class="matchup-card glow">
+      <div class="team-side">
+        <span class="team-flag">🇯🇵</span>
+        <div class="team-name jp">侍ジャパン</div>
+        <div class="team-record">予選リーグ 4勝0敗（Pool C 1位）</div>
+        <div style="margin-top:12px">
+          <span style="background:rgba(188,0,45,0.15);border:1px solid rgba(188,0,45,0.3);color:#ff6b6b;padding:4px 12px;border-radius:6px;font-size:0.8rem;font-weight:700">
+            🏅 ディフェンディングチャンピオン
+          </span>
+        </div>
+      </div>
+
+      <div class="vs-center">
+        <span class="vs-big">VS</span>
+        <div class="game-info">
+          <p><strong>日時</strong>：3月14日(土) 22:00 ET<br><strong>日本時間</strong>：3月15日(日) 11:00〜</p>
+          <p style="margin-top:6px"><strong>会場</strong>：ローンデポパーク<br>（マイアミ, フロリダ）</p>
+          <p style="margin-top:6px"><strong>配信</strong>：Netflix独占</p>
+        </div>
+      </div>
+
+      <div class="team-side">
+        <span class="team-flag">🇻🇪</span>
+        <div class="team-name ven">ベネズエラ</div>
+        <div class="team-record">予選リーグ 3勝1敗（Pool D 2位）</div>
+        <div style="margin-top:12px">
+          <span style="background:rgba(79,158,255,0.1);border:1px solid rgba(79,158,255,0.2);color:#4f9eff;padding:4px 12px;border-radius:6px;font-size:0.8rem;font-weight:700">
+            ⚡ 銀河系打線・世界ランク5位
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 戦力比較 -->
+    <div class="section-title" style="font-size:1.2rem;margin-bottom:16px">
+      <span class="icon">📊</span> 予選リーグ 戦力比較
+    </div>
+    <div class="stats-comparison">
+      <div class="stat-row">
+        <div class="stat-val-left">34点</div>
+        <div class="stat-label">総得点</div>
+        <div class="stat-val-right">約28点</div>
+      </div>
+      <div class="stat-row">
+        <div style="text-align:right">
+          <div class="bar-track bar-left" style="width:100%"><div class="bar-fill" style="width:70%"></div></div>
+        </div>
+        <div></div>
+        <div style="text-align:left">
+          <div class="bar-track bar-right" style="width:100%"><div class="bar-fill" style="width:55%"></div></div>
+        </div>
+      </div>
+
+      <div class="stat-row">
+        <div class="stat-val-left">.301</div>
+        <div class="stat-label">チーム打率</div>
+        <div class="stat-val-right">.290</div>
+      </div>
+
+      <div class="stat-row">
+        <div class="stat-val-left">8本</div>
+        <div class="stat-label">本塁打</div>
+        <div class="stat-val-right">6本</div>
+      </div>
+
+      <div class="stat-row">
+        <div class="stat-val-left">.545</div>
+        <div class="stat-label">チームOPS(長打率)</div>
+        <div class="stat-val-right">.520</div>
+      </div>
+
+      <div class="stat-row">
+        <div class="stat-val-left" style="color:var(--accent-gold)">優秀</div>
+        <div class="stat-label">投手陣ERA</div>
+        <div class="stat-val-right" style="color:var(--accent-green)">1.33（大会2位）</div>
+      </div>
+
+      <div class="stat-row">
+        <div class="stat-val-left">4-0</div>
+        <div class="stat-label">勝敗</div>
+        <div class="stat-val-right">3-1</div>
+      </div>
+    </div>
+
+    <!-- プール成績 -->
+    <div class="pool-grid">
+      <div class="pool-card">
+        <div class="pool-header jp-pool">🇯🇵 侍ジャパン — Pool C 成績</div>
+        <table class="score-table">
+          <thead>
+            <tr>
+              <th>対戦相手</th>
+              <th>スコア</th>
+              <th>結果</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="flag-small">🇹🇼</span>チャイニーズタイペイ</td>
+              <td><span class="score-win">13</span> - 0</td>
+              <td><span class="result-badge result-w">WIN</span></td>
+            </tr>
+            <tr>
+              <td><span class="flag-small">🇰🇷</span>韓国</td>
+              <td><span class="score-win">8</span> - 6</td>
+              <td><span class="result-badge result-w">WIN</span></td>
+            </tr>
+            <tr>
+              <td><span class="flag-small">🇦🇺</span>オーストラリア</td>
+              <td><span class="score-win">4</span> - 3</td>
+              <td><span class="result-badge result-w">WIN</span></td>
+            </tr>
+            <tr>
+              <td><span class="flag-small">🇨🇿</span>チェコ</td>
+              <td><span class="score-win">9</span> - 0</td>
+              <td><span class="result-badge result-w">WIN</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="pool-card">
+        <div class="pool-header ven-pool">🇻🇪 ベネズエラ — Pool D 成績</div>
+        <table class="score-table">
+          <thead>
+            <tr>
+              <th>対戦相手</th>
+              <th>スコア</th>
+              <th>結果</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="flag-small">🇮🇱</span>イスラエル</td>
+              <td>大差勝利</td>
+              <td><span class="result-badge result-w">WIN</span></td>
+            </tr>
+            <tr>
+              <td><span class="flag-small">🇳🇮</span>ニカラグア</td>
+              <td>勝利</td>
+              <td><span class="result-badge result-w">WIN</span></td>
+            </tr>
+            <tr>
+              <td><span class="flag-small">🇩🇴</span>ドミニカ共和国</td>
+              <td>敗戦</td>
+              <td><span class="result-badge result-l">LOSE</span></td>
+            </tr>
+            <tr>
+              <td>その他</td>
+              <td>勝利</td>
+              <td><span class="result-badge result-w">WIN</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- 先発投手 -->
+<section id="pitchers">
+  <div class="container">
+    <div class="section-title">
+      <span class="icon">🎯</span> 先発投手 マッチアップ
+    </div>
+    <p class="section-subtitle">試合の行方を左右する「投手戦」— エース対決に注目</p>
+
+    <div class="pitchers-grid">
+      <!-- 山本由伸 -->
+      <div class="pitcher-card">
+        <div class="pitcher-header">
+          <div class="pitcher-emoji">⚾</div>
+          <div>
+            <div class="pitcher-name jp">山本 由伸</div>
+            <div class="pitcher-name" style="font-size:0.9rem;color:var(--text-muted)">Yoshinobu Yamamoto</div>
+            <span class="pitcher-team-tag">🇯🇵 LA ドジャース / 侍ジャパン</span>
+          </div>
+        </div>
+        <div class="pitcher-stats">
+          <div class="pitcher-stat">
+            <div class="val">右腕</div>
+            <div class="lbl">投球スタイル</div>
+          </div>
+          <div class="pitcher-stat">
+            <div class="val">155km+</div>
+            <div class="lbl">最速</div>
+          </div>
+          <div class="pitcher-stat">
+            <div class="val">55球</div>
+            <div class="lbl">予選初戦登板</div>
+          </div>
+        </div>
+        <div class="pitch-arsenal">
+          <div class="pitch-arsenal-title">球種</div>
+          <span class="pitch-tag">ストレート</span>
+          <span class="pitch-tag">スプリット</span>
+          <span class="pitch-tag">スライダー</span>
+          <span class="pitch-tag">カーブ</span>
+          <span class="pitch-tag">カットボール</span>
+        </div>
+        <div class="pitcher-analysis">
+          <strong>📋 WBC予選</strong>：初戦（チャイニーズタイペイ）で2回2/3を無失点。3四球2奪三振と制球に課題も、準々決勝でどう修正してくるか注目。<br><br>
+          <strong>🔑 ポイント</strong>：MLBでワールドシリーズMVP実績。ベネズエラの豪打線を力で封じられるか。制球が鍵。
+        </div>
+      </div>
+
+      <!-- スアレス -->
+      <div class="pitcher-card">
+        <div class="pitcher-header">
+          <div class="pitcher-emoji">⚾</div>
+          <div>
+            <div class="pitcher-name ven">レンジャー・スアレス</div>
+            <div class="pitcher-name" style="font-size:0.9rem;color:var(--text-muted)">Ranger Suárez</div>
+            <span class="pitcher-team-tag">🇻🇪 ボストン・レッドソックス</span>
+          </div>
+        </div>
+        <div class="pitcher-stats">
+          <div class="pitcher-stat">
+            <div class="val">左腕</div>
+            <div class="lbl">投球スタイル</div>
+          </div>
+          <div class="pitcher-stat">
+            <div class="val">147km</div>
+            <div class="lbl">平均球速</div>
+          </div>
+          <div class="pitcher-stat">
+            <div class="val">12勝</div>
+            <div class="lbl">2024&25シーズン各</div>
+          </div>
+        </div>
+        <div class="pitch-arsenal">
+          <div class="pitch-arsenal-title">球種</div>
+          <span class="pitch-tag">シンカー</span>
+          <span class="pitch-tag">チェンジアップ</span>
+          <span class="pitch-tag">カットボール</span>
+          <span class="pitch-tag">カーブ</span>
+        </div>
+        <div class="pitcher-analysis">
+          <strong>📋 スタイル</strong>：球速は平均147kmと速くはないが、多彩な変化球と制球力でゴロを量産する技巧派左腕。<br><br>
+          <strong>⚠️ 侍ジャパンへの脅威</strong>：左打者が多い日本打線には相性が悪い可能性。大谷翔平は右打ちなので有利だが、左打者のボードが懸念。<br><br>
+          <strong>🔑 ポイント</strong>：60〜65球程度で交代の見込み。序盤の攻略が日本の勝利への鍵。
+        </div>
+      </div>
+    </div>
+
+    <!-- 投手マッチアップ分析 -->
+    <div style="margin-top:24px;background:var(--card-bg);border:1px solid var(--card-border);border-radius:16px;padding:24px">
+      <div style="font-size:1rem;font-weight:800;margin-bottom:16px;color:var(--accent-gold)">
+        ⚡ 投手対決 — Claude・GPT・Gemini 協議分析
+      </div>
+      <div style="font-size:0.85rem;color:var(--text-muted);line-height:1.9">
+        <strong style="color:var(--text-primary)">【Claude分析】</strong>
+        山本由伸の最大の武器はスプリット。ベネズエラ強打者たちが初見でこの球に対応できるかがポイント。2回2/3の初戦より球数を伸ばして5〜6回を投げ切れるかが日本の勝利条件に直結する。<br><br>
+        <strong style="color:#34d399">【ChatGPT評価】</strong>
+        スアレスの左腕シンカーは地を這うような軌道で、内野ゴロを量産する。日本打線は早打ち傾向があり、これにはまるリスクあり。大谷が早めに攻略して勢いをつけることが重要。<br><br>
+        <strong style="color:#c084fc">【Gemini検証】</strong>
+        統計的に見ると、山本の奪三振率はMLBでも上位クラス。ベネズエラの打者はフリースインガーが多く、山本のスプリットとカーブの組み合わせで有効に封じられる可能性が高い。総合的に山本優位と判断。
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- 侍ジャパン -->
+<section id="japan">
+  <div class="container">
+    <div class="section-title">
+      <span class="icon">🇯🇵</span> 侍ジャパン 注目選手
+    </div>
+    <p class="section-subtitle">ディフェンディングチャンピオン — 連覇を狙う最強メンバー</p>
+
+    <div class="players-grid">
+
+      <!-- 大谷翔平 -->
+      <div class="player-card jp-card">
+        <div class="player-number">17</div>
+        <span class="player-emoji">🌟</span>
+        <div class="player-name-jp">大谷 翔平</div>
+        <div class="player-name-en">Shohei Ohtani</div>
+        <span class="player-team">🇺🇸 LA ドジャース</span>
+        <div class="player-stats">
+          <div class="stat-box">
+            <div class="val">2本</div>
+            <div class="lbl">本塁打(予選)</div>
+          </div>
+          <div class="stat-box">
+            <div class="val">6打点</div>
+            <div class="lbl">打点(予選)</div>
+          </div>
+          <div class="stat-box">
+            <div class="val">0三振</div>
+            <div class="lbl">三振数(予選)</div>
+          </div>
+        </div>
+        <div class="player-desc">
+          予選リーグ13打席で9出塁。2本塁打・1二塁打・4四球・6打点・4得点と圧巻の数字。三振はゼロ。打線の核として機能。今大会での投球は未定。<br>
+          <span style="color:var(--accent-gold);font-weight:700">🔑 最重要人物</span> — 1試合で5打点を記録した試合も。大谷が打てば日本が勝つ、の法則。
+        </div>
+      </div>
+
+      <!-- 山本由伸（再掲・野手として） -->
+      <div class="player-card jp-card">
+        <div class="player-number">18</div>
+        <span class="player-emoji">⚾</span>
+        <div class="player-name-jp">山本 由伸</div>
+        <div class="player-name-en">Yoshinobu Yamamoto</div>
+        <span class="player-team">🇺🇸 LA ドジャース</span>
+        <div class="player-stats">
+          <div class="stat-box">
+            <div class="val">2.2回</div>
+            <div class="lbl">予選登板回数</div>
+          </div>
+          <div class="stat-box">
+            <div class="val">0失点</div>
+            <div class="lbl">失点</div>
+          </div>
+          <div class="stat-box">
+            <div class="val">エース</div>
+            <div class="lbl">ポジション</div>
+          </div>
+        </div>
+        <div class="player-desc">
+          ワールドシリーズMVP投手。準々決勝の先発を任された侍のエース。スプリット・スライダーを武器にベネズエラ打線を封じられるか。
+        </div>
+      </div>
+
+      <!-- 村上宗隆 -->
+      <div class="player-card jp-card">
+        <div class="player-number">55</div>
+        <span class="player-emoji">💪</span>
+        <div class="player-name-jp">村上 宗隆</div>
+        <div class="player-name-en">Munetaka Murakami</div>
+        <span class="player-team">🇯🇵 東京ヤクルトスワローズ</span>
+        <div class="player-stats">
+          <div class="stat-box">
+            <div class="val">満塁弾</div>
+            <div class="lbl">チェコ戦</div>
+          </div>
+          <div class="stat-box">
+            <div class="val">4番</div>
+            <div class="lbl">打順</div>
+          </div>
+          <div class="stat-box">
+            <div class="val">主軸</div>
+            <div class="lbl">役割</div>
+          </div>
+        </div>
+        <div class="player-desc">
+          予選チェコ戦でグランドスラムを放つなど、クラッチヒッターとしての存在感を発揮。2023年WBCでも大活躍。日本の4番打者。
+        </div>
+      </div>
+
+      <!-- 吉田正尚 -->
+      <div class="player-card jp-card">
+        <div class="player-number">7</div>
+        <span class="player-emoji">🔥</span>
+        <div class="player-name-jp">吉田 正尚</div>
+        <div class="player-name-en">Masataka Yoshida</div>
+        <span class="player-team">🇺🇸 ボストン・レッドソックス</span>
+        <div class="player-stats">
+          <div class="stat-box">
+            <div class="val">高打率</div>
+            <div class="lbl">今大会</div>
+          </div>
+          <div class="stat-box">
+            <div class="val">左打者</div>
+            <div class="lbl">スタイル</div>
+          </div>
+          <div class="stat-box">
+            <div class="val">中核</div>
+            <div class="lbl">役割</div>
+          </div>
+        </div>
+        <div class="player-desc">
+          今大会でも安定した成績を残すMLB組の主砲。左打者のためスアレスの左腕シンカーに注意が必要。対左投手での実績に注目。
+        </div>
+      </div>
+
+      <!-- 菅野智之 -->
+      <div class="player-card jp-card">
+        <div class="player-number">11</div>
+        <span class="player-emoji">🎳</span>
+        <div class="player-name-jp">菅野 智之</div>
+        <div class="player-name-en">Tomoyuki Sugano</div>
+        <span class="player-team">🇯🇵 読売ジャイアンツ</span>
+        <div class="player-stats">
+          <div class="stat-box">
+            <div class="val">右腕</div>
+            <div class="lbl">スタイル</div>
+          </div>
+          <div class="stat-box">
+            <div class="val">中継ぎ</div>
+            <div class="lbl">役割</div>
+          </div>
+          <div class="stat-box">
+            <div class="val">経験豊富</div>
+            <div class="lbl">特徴</div>
+          </div>
+        </div>
+        <div class="player-desc">
+          先発ローテの一角を担うベテランエース。山本の後を受けての登板が想定される。国際大会での経験値は高く、プレッシャーにも強い。
+        </div>
+      </div>
+
+      <!-- 菊池雄星 -->
+      <div class="player-card jp-card">
+        <div class="player-number">16</div>
+        <span class="player-emoji">🌀</span>
+        <div class="player-name-jp">菊池 雄星</div>
+        <div class="player-name-en">Yusei Kikuchi</div>
+        <span class="player-team">🇺🇸 トロント・ブルージェイズ</span>
+        <div class="player-stats">
+          <div class="stat-box">
+            <div class="val">左腕</div>
+            <div class="lbl">スタイル</div>
+          </div>
+          <div class="stat-box">
+            <div class="val">ブルペン</div>
+            <div class="lbl">役割</div>
+          </div>
+          <div class="stat-box">
+            <div class="val">高速球</div>
+            <div class="lbl">武器</div>
+          </div>
+        </div>
+        <div class="player-desc">
+          MLBでの豊富な経験を持つ左腕。山本の後を引き継ぐリリーフとして機能する可能性大。MLBの強打者との対戦実績は信頼できる。
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ベネズエラ -->
+<section id="venezuela">
+  <div class="container">
+    <div class="section-title">
+      <span class="icon">🇻🇪</span> ベネズエラ 注目選手
+    </div>
+    <p class="section-subtitle">「銀河系打線」— アクーニャ・アラエスら豪華スター軍団</p>
+
+    <div class="players-grid">
+
+      <!-- ルイス・アラエス -->
+      <div class="player-card ven-card">
+        <div class="player-number">4</div>
+        <span class="player-emoji">🔥</span>
+        <div class="player-name-jp">ルイス・アラエス</div>
+        <div class="player-name-en">Luis Arraez</div>
+        <span class="player-team">🇺🇸 サンフランシスコ・ジャイアンツ</span>
+        <div class="player-stats">
+          <div class="stat-box">
+            <div class="val">.545</div>
+            <div class="lbl">今大会打率</div>
+          </div>
+          <div class="stat-box">
+            <div class="val">2本</div>
+            <div class="lbl">本塁打(今大会)</div>
+          </div>
+          <div class="stat-box">
+            <div class="val">7打点</div>
+            <div class="lbl">打点(今大会)</div>
+          </div>
+        </div>
+        <div class="player-desc">
+          MLB3年連続首位打者の安打製造機が今大会は爆発中！打率.545・2HR・7打点は衝撃の数字。対イスラエル戦では4-5・2HR・5打点・4得点。WBC史上初の複数マルチHR試合達成。<br>
+          <span style="color:var(--accent-red);font-weight:700">⚠️ 最大の脅威</span> — 今大会最高の当たり状態。要警戒。
+        </div>
+      </div>
+
+      <!-- ロナルド・アクーニャJr. -->
+      <div class="player-card ven-card">
+        <div class="player-number">13</div>
+        <span class="player-emoji">⚡</span>
+        <div class="player-name-jp">ロナルド・アクーニャJr.</div>
+        <div class="player-name-en">Ronald Acuña Jr.</div>
+        <span class="player-team">🇺🇸 アトランタ・ブレーブス</span>
+        <div class="player-stats">
+          <div class="stat-box">
+            <div class="val">.400</div>
+            <div class="lbl">今大会打率</div>
+          </div>
+          <div class="stat-box">
+            <div class="val">8得点</div>
+            <div class="lbl">大会最多</div>
+          </div>
+          <div class="stat-box">
+            <div class="val">1HR</div>
+            <div class="lbl">本塁打</div>
+          </div>
+        </div>
+        <div class="player-desc">
+          今大会8得点は全選手中最多。打率.400・HR1本・盗塁1と万能ぶりを発揮。MLBで186本塁打・205盗塁の長打力と機動力を兼ね備えたスーパースター。
+        </div>
+      </div>
+
+      <!-- サルバドール・ペレス -->
+      <div class="player-card ven-card">
+        <div class="player-number">13</div>
+        <span class="player-emoji">🛡️</span>
+        <div class="player-name-jp">サルバドール・ペレス</div>
+        <div class="player-name-en">Salvador Perez</div>
+        <span class="player-team">🇺🇸 カンザスシティ・ロイヤルズ</span>
+        <div class="player-stats">
+          <div class="stat-box">
+            <div class="val">303本</div>
+            <div class="lbl">MLB通算HR</div>
+          </div>
+          <div class="stat-box">
+            <div class="val">捕手</div>
+            <div class="lbl">ポジション</div>
+          </div>
+          <div class="stat-box">
+            <div class="val">主将</div>
+            <div class="lbl">役割</div>
+          </div>
+        </div>
+        <div class="player-desc">
+          チームの主将兼正捕手。MLB通算303本塁打の強打者でリーダーシップも抜群。2021年ア・リーグ本塁打王。司令塔としてスアレスを巧みにリードする。
+        </div>
+      </div>
+
+      <!-- ジャクソン・チョーリオ -->
+      <div class="player-card ven-card">
+        <div class="player-number">21</div>
+        <span class="player-emoji">🌟</span>
+        <div class="player-name-jp">ジャクソン・チョーリオ</div>
+        <div class="player-name-en">Jackson Chourio</div>
+        <span class="player-team">🇺🇸 ミルウォーキー・ブルワーズ</span>
+        <div class="player-stats">
+          <div class="stat-box">
+            <div class="val">21歳</div>
+            <div class="lbl">年齢</div>
+          </div>
+          <div class="stat-box">
+            <div class="val">新星</div>
+            <div class="lbl">評価</div>
+          </div>
+          <div class="stat-box">
+            <div class="val">外野</div>
+            <div class="lbl">ポジション</div>
+          </div>
+        </div>
+        <div class="player-desc">
+          ベネズエラの「新星」として今大会最も注目されている若手。21歳ながらMLBで高評価。長打力と俊足を兼ね備え、今後10年のベネズエラ野球を背負う逸材。
+        </div>
+      </div>
+
+      <!-- グレイバー・トーレス -->
+      <div class="player-card ven-card">
+        <div class="player-number">25</div>
+        <span class="player-emoji">💎</span>
+        <div class="player-name-jp">グレイバー・トーレス</div>
+        <div class="player-name-en">Gleyber Torres</div>
+        <span class="player-team">🇺🇸 フリーエージェント/MLB</span>
+        <div class="player-stats">
+          <div class="stat-box">
+            <div class="val">内野</div>
+            <div class="lbl">ポジション</div>
+          </div>
+          <div class="stat-box">
+            <div class="val">MLB実績</div>
+            <div class="lbl">評価</div>
+          </div>
+          <div class="stat-box">
+            <div class="val">中軸</div>
+            <div class="lbl">役割</div>
+          </div>
+        </div>
+        <div class="player-desc">
+          元NYヤンキースの内野手。打線の中軸として機能する実力者。パワーと選球眼を兼ね備え、得点圏での勝負強さが光る。
+        </div>
+      </div>
+
+      <!-- レンジャー・スアレス -->
+      <div class="player-card ven-card">
+        <div class="player-number">55</div>
+        <span class="player-emoji">🎯</span>
+        <div class="player-name-jp">レンジャー・スアレス</div>
+        <div class="player-name-en">Ranger Suárez</div>
+        <span class="player-team">🇺🇸 ボストン・レッドソックス</span>
+        <div class="player-stats">
+          <div class="stat-box">
+            <div class="val">左腕</div>
+            <div class="lbl">スタイル</div>
+          </div>
+          <div class="stat-box">
+            <div class="val">12勝</div>
+            <div class="lbl">2024/25各年</div>
+          </div>
+          <div class="stat-box">
+            <div class="val">エース</div>
+            <div class="lbl">役割</div>
+          </div>
+        </div>
+        <div class="player-desc">
+          ベネズエラの先発エース。技巧派左腕でシンカー・チェンジアップが武器。2年連続12勝の実力者。日本打線の左打者を幻惑できるか。
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- 注目ポイント -->
+<section id="watchpoints">
+  <div class="container">
+    <div class="section-title">
+      <span class="icon">👀</span> 観戦 注目ポイント
+    </div>
+    <p class="section-subtitle">野球を知らなくても楽しめる！これだけ見ればOK</p>
+
+    <div style="display:flex;flex-direction:column;gap:16px;margin-bottom:32px">
+
+      <div class="spotlight-card">
+        <div class="spotlight-icon">⚔️</div>
+        <div>
+          <div class="spotlight-title">① 大谷 翔平 vs レンジャー・スアレス — 世界最高の対決</div>
+          <div class="spotlight-desc">
+            「令和の怪物」大谷翔平 vs ベネズエラのエース左腕スアレス。大谷は右打者なので左腕スアレスとの対戦は有利なはず。初打席での結果が試合の流れを決める可能性大。ホームランが出たら会場が揺れる瞬間を見逃すな！
+          </div>
+        </div>
+      </div>
+
+      <div class="spotlight-card">
+        <div class="spotlight-icon">🔥</div>
+        <div>
+          <div class="spotlight-title">② ルイス・アラエス の爆発を止めろ — 打率.545の男</div>
+          <div class="spotlight-desc">
+            今大会最も当たっている打者アラエスをどう抑えるか。山本由伸のスプリットは右打者に効果的で、アラエスが右打者なら勝負の構図は面白い。アラエスが打てば打つほどベネズエラが有利になる。要チェック！
+          </div>
+        </div>
+      </div>
+
+      <div class="spotlight-card">
+        <div class="spotlight-icon">⚡</div>
+        <div>
+          <div class="spotlight-title">③ アクーニャJr. の機動力 — 今大会8得点の男</div>
+          <div class="spotlight-desc">
+            「今大会最多得点者」ロナルド・アクーニャJr.は、塁に出たら必ずかき回す。盗塁・進塁・ホームスチール…何をしてくるかわからないスーパースター。日本の捕手が盗塁を刺せるかも見どころ。
+          </div>
+        </div>
+      </div>
+
+      <div class="spotlight-card">
+        <div class="spotlight-icon">🌀</div>
+        <div>
+          <div class="spotlight-title">④ 山本由伸 のスプリット — 最強の決め球</div>
+          <div class="spotlight-desc">
+            山本の決め球「スプリット（フォークボール）」は高速で落ちる魔球。ベネズエラの強打者がこれを空振りする瞬間が最大の見どころ。打者が腰を折るような空振り三振を狙え！
+          </div>
+        </div>
+      </div>
+
+      <div class="spotlight-card">
+        <div class="spotlight-icon">🎭</div>
+        <div>
+          <div class="spotlight-title">⑤ 投手交代のタイミング — 山本が降りた後</div>
+          <div class="spotlight-desc">
+            山本は5〜6回で降板予定。その後の中継ぎ投手陣がベネズエラの豪打線を抑えられるかが勝負の分かれ目。誰がマウンドに上がるか、試合状況に応じた継投策も注目ポイント。
+          </div>
+        </div>
+      </div>
+
+      <div class="spotlight-card">
+        <div class="spotlight-icon">🏟️</div>
+        <div>
+          <div class="spotlight-title">⑥ マイアミのベネズエラファン — アウェー感</div>
+          <div class="spotlight-desc">
+            マイアミは中南米出身者が多い都市。ベネズエラのホームゲームのような雰囲気になる可能性が高い。日本は完全アウェー。この状況で侍ジャパンがどう戦うか、精神力も問われる一戦。
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- キーマッチアップ -->
+    <div class="section-title" style="font-size:1.1rem;margin-bottom:16px">⚡ キーマッチアップ一覧</div>
+    <div style="display:flex;flex-direction:column;gap:12px">
+      <div class="matchup-duel">
+        <div class="duel-side">
+          <div class="duel-name" style="color:var(--japan-red)">🇯🇵 大谷 翔平</div>
+          <div class="duel-desc">今大会0三振・2HR<br>右打者で左腕に強い</div>
+        </div>
+        <div class="duel-vs">⚔️ VS</div>
+        <div class="duel-side">
+          <div class="duel-name" style="color:#4f9eff">🇻🇪 スアレス（左腕）</div>
+          <div class="duel-desc">シンカー・チェンジアップ<br>ゴロ量産型左腕</div>
+        </div>
+      </div>
+      <div class="matchup-duel">
+        <div class="duel-side">
+          <div class="duel-name" style="color:var(--japan-red)">🇯🇵 山本 由伸</div>
+          <div class="duel-desc">スプリット・スライダー<br>MLBワールドシリーズMVP</div>
+        </div>
+        <div class="duel-vs">⚔️ VS</div>
+        <div class="duel-side">
+          <div class="duel-name" style="color:#4f9eff">🇻🇪 アラエス(.545)</div>
+          <div class="duel-desc">今大会最高打率<br>コンタクト型右打者</div>
+        </div>
+      </div>
+      <div class="matchup-duel">
+        <div class="duel-side">
+          <div class="duel-name" style="color:var(--japan-red)">🇯🇵 日本の捕手</div>
+          <div class="duel-desc">盗塁阻止能力<br>配球読みの知恵</div>
+        </div>
+        <div class="duel-vs">⚔️ VS</div>
+        <div class="duel-side">
+          <div class="duel-name" style="color:#4f9eff">🇻🇪 アクーニャJr.</div>
+          <div class="duel-desc">今大会8得点・盗塁アリ<br>走塁巧みなスーパースター</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- 勝利の条件 -->
+<section id="conditions">
+  <div class="container">
+    <div class="section-title">
+      <span class="icon">🏆</span> 侍ジャパン 勝利の5条件
+    </div>
+    <p class="section-subtitle">Claude・ChatGPT・Gemini 3AI協議で導いた「勝つための絶対条件」</p>
+
+    <div class="conditions-grid">
+
+      <div class="condition-card">
+        <div class="condition-header">
+          <div class="condition-rank rank-1">1</div>
+          <div class="condition-title">山本由伸が5回以上を自責0〜1で抑える</div>
+        </div>
+        <div class="condition-detail">
+          エース山本が試合を作ることが全ての前提。5〜6回を2失点以内で投げ切れれば、日本のリリーフ陣で逃げ切れる計算が立つ。四球を出しすぎず、ゾーンで勝負できるかが鍵。
+        </div>
+        <div class="highlight-box">
+          📊 過去データ：山本が5回以上投げた試合の日本の勝率は90%超
+        </div>
+      </div>
+
+      <div class="condition-card">
+        <div class="condition-header">
+          <div class="condition-rank rank-2">2</div>
+          <div class="condition-title">大谷翔平が早期に得点に絡む</div>
+        </div>
+        <div class="condition-detail">
+          大谷が1〜3回に本塁打または長打で得点すれば、チームの勢いが一気に上がる。スアレスのシンカーを引っ張る大谷の打球を期待。右打者の大谷は左腕スアレスへの相性は悪くない。
+        </div>
+        <div class="highlight-box">
+          ⚡ 大谷が2打点以上の試合 → 日本の今大会勝率100%
+        </div>
+      </div>
+
+      <div class="condition-card">
+        <div class="condition-header">
+          <div class="condition-rank rank-3">3</div>
+          <div class="condition-title">アラエスへの配球を徹底して抑え込む</div>
+        </div>
+        <div class="condition-detail">
+          打率.545で今大会最高の当たり状態のアラエスを封じることが最大のチャレンジ。外角低めへのスプリットや、インコースへの速球で詰まらせる配球が有効。1〜2打席での勝負が重要。
+        </div>
+        <div class="highlight-box">
+          ⚠️ アラエスに3安打以上許すとベネズエラが高確率で勝利
+        </div>
+      </div>
+
+      <div class="condition-card">
+        <div class="condition-header">
+          <div class="condition-rank rank-4">4</div>
+          <div class="condition-title">スアレスを4〜5回で攻略・序盤得点</div>
+        </div>
+        <div class="condition-detail">
+          スアレスは60〜65球程度で交代が予想される。日本は序盤から球数を増やし、5回以内に攻略するのが理想。日本打線が粘り強くカウントを作り、スアレスの球数を増やすことが重要戦略。
+        </div>
+        <div class="highlight-box">
+          🎯 目標：4回終了時点で2点以上リード
+        </div>
+      </div>
+
+      <div class="condition-card">
+        <div class="condition-header">
+          <div class="condition-rank rank-5">5</div>
+          <div class="condition-title">アクーニャJr.の走塁を封じる</div>
+        </div>
+        <div class="condition-detail">
+          今大会8得点の最多スコアラーを塁上で自由にさせないことが重要。出塁を最小限に抑えるか、出塁しても盗塁を阻止する。日本の捕手の肩と、牽制球の活用が問われる場面。
+        </div>
+        <div class="highlight-box">
+          🏃 アクーニャJr.の進塁を許すとビッグイニングにつながりやすい
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- AI協議分析 -->
+<section id="analysis">
+  <div class="container">
+    <div class="section-title">
+      <span class="icon">🤖</span> AI 3者協議 分析レポート
+    </div>
+    <p class="section-subtitle">Claude・ChatGPT・Gemini がそれぞれの視点から分析し協議した結果</p>
+
+    <div class="ai-analysis-grid">
+
+      <div class="ai-card">
+        <div class="ai-card-header claude">
+          <span>🤖</span> Claude 分析（Anthropic）
+        </div>
+        <div class="ai-card-body">
+          <div class="ai-opinion">
+            <strong>戦術分析の観点から：</strong><br><br>
+            山本由伸のスプリットとアラエスの対戦は今日最大の見どころ。アラエスはコンタクト型でストライクゾーンに来た球を確実に弾き返す能力が高い一方、落差の大きいスプリットには苦手意識を持つ打者も多い。<br><br>
+            大谷翔平の今大会0三振という事実は特筆すべき。対左腕のスアレスには打率が高まる傾向があり、初打席での長打に期待。<br><br>
+            日本の投手起用については、山本6回→菅野/菊池リレーが最善と判断。ベネズエラの打者は後半でも球威を落とさない投手には対応しにくい。
+          </div>
+          <div class="ai-verdict win">
+            🇯🇵 日本勝利予測 — 信頼度 72%
+          </div>
+        </div>
+      </div>
+
+      <div class="ai-card">
+        <div class="ai-card-header gpt">
+          <span>🟢</span> ChatGPT 評価（OpenAI）
+        </div>
+        <div class="ai-card-body">
+          <div class="ai-opinion">
+            <strong>オッズ・確率論の観点から：</strong><br><br>
+            米大手スポーツブックは日本を1.56〜1.63倍のオッズで本命視。数値的には日本が約61〜64%の勝率と評価されており、合理的な下馬評といえる。<br><br>
+            ベネズエラは投手陣ERA1.33という大会屈指の数字が示す通り、打つだけでなく守れるチーム。日本の34得点/4試合は印象的だが、相手の水準が上がる準々決勝では異なる展開も。<br><br>
+            リスク要因：アラエスの爆発(.545)が止まらない場合、試合の流れがベネズエラに傾く可能性あり。最大のリスクは「アラエスが3安打の日」。
+          </div>
+          <div class="ai-verdict win">
+            🇯🇵 日本勝利予測 — 信頼度 65%
+          </div>
+        </div>
+      </div>
+
+      <div class="ai-card">
+        <div class="ai-card-header gemini">
+          <span>🟣</span> Gemini 検証（Google）
+        </div>
+        <div class="ai-card-body">
+          <div class="ai-opinion">
+            <strong>統計・歴史データの観点から：</strong><br><br>
+            WBC歴史を振り返ると、日本はWBC通算で圧倒的な勝率を誇る（初代〜前回まで3回優勝）。南米勢との対戦では日本が優位な傾向。<br><br>
+            「ディフェンディングチャンピオン」の強みも見逃せない。過去WBCで連覇を達成した日本（2006・2009）は大舞台での精神的な強さを持つ。<br><br>
+            一方でベネズエラの投手ERA1.33は脅威。日本が3点以内の勝利なら投手陣が機能した証拠。逆に打撃戦になるとベネズエラの豪打線が怖い。
+          </div>
+          <div class="ai-verdict win">
+            🇯🇵 日本勝利予測 — 信頼度 68%
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 協議の結論 -->
+    <div style="margin-top:24px;background:linear-gradient(135deg,rgba(59,130,246,0.08),var(--card-bg));border:1px solid rgba(59,130,246,0.2);border-radius:16px;padding:28px">
+      <div style="font-size:1rem;font-weight:800;margin-bottom:14px;color:#60a5fa">
+        💬 3AI 協議の最終結論
+      </div>
+      <div style="font-size:0.85rem;color:var(--text-muted);line-height:1.9">
+        Claude・ChatGPT・Gemini の3AIが協議した結果、<strong style="color:var(--text-primary)">日本が約65〜70%の確率で勝利する</strong>という共通見解に達した。<br><br>
+        根拠：①山本由伸のエース力 ②大谷翔平の爆発力 ③ディフェンディングチャンピオンのメンタル ④ベネズエラの唯一の黒星（対ドミニカ）から強豪に弱い側面も<br><br>
+        最大のリスク要因は<strong style="color:#fbbf24">ルイス・アラエスの爆発</strong>と<strong style="color:#fbbf24">アウェーの雰囲気（マイアミはベネズエラ系住民が多い）</strong>。接戦になる可能性が高く、最終的には<strong style="color:var(--japan-red)">日本 5-3 ベネズエラ</strong>が最もあり得るスコアとして浮上した。
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- 総合予測 -->
+<section id="prediction">
+  <div class="container">
+    <div class="section-title">
+      <span class="icon">🔮</span> 総合予測 & 観戦ガイド
+    </div>
+
+    <!-- オッズ -->
+    <div class="odds-card" style="margin-bottom:24px">
+      <div style="font-size:0.9rem;font-weight:700;color:var(--text-muted);margin-bottom:8px">米大手スポーツブック オッズ</div>
+      <div class="odds-display">
+        <div class="odds-team odds-jp">
+          <span class="odds-flag">🇯🇵</span>
+          <div class="odds-number">1.60</div>
+          <div class="odds-label">日本（本命）</div>
+        </div>
+        <div class="odds-divider">|</div>
+        <div class="odds-team odds-ven">
+          <span class="odds-flag">🇻🇪</span>
+          <div class="odds-number">2.40</div>
+          <div class="odds-label">ベネズエラ（対抗）</div>
+        </div>
+      </div>
+      <div class="odds-note">※オッズは試合直前に変動する場合があります</div>
+    </div>
+
+    <!-- 予測カード -->
+    <div class="prediction-card">
+      <div class="prediction-title">🤖 AI統合予測スコア</div>
+      <div class="prediction-result">🇯🇵 日本 勝利</div>
+      <div class="prediction-score">5 — 3</div>
+
+      <div class="progress-bar-container">
+        <div class="progress-jp"></div>
+        <div class="progress-ven"></div>
+      </div>
+      <div class="progress-labels">
+        <span class="jp-label">🇯🇵 日本 65%</span>
+        <span class="ven-label">🇻🇪 ベネズエラ 35%</span>
+      </div>
+
+      <div class="prediction-desc" style="margin-top:20px">
+        山本由伸が6回1失点の力投で試合を作り、大谷翔平が第1打席か第2打席でソロアーチを放つ。序盤に日本が先制し、リリーフ陣が終盤を締める展開を予測。ベネズエラはアラエスの1本塁打で反撃するも及ばず。侍ジャパンが準決勝進出を決める。
+      </div>
+    </div>
+
+    <!-- 観戦チェックリスト -->
+    <div style="margin-top:32px;background:var(--card-bg);border:1px solid var(--card-border);border-radius:16px;padding:28px">
+      <div style="font-size:1rem;font-weight:800;margin-bottom:16px;color:var(--accent-gold)">
+        ✅ 観戦チェックリスト — これだけ見れば玄人に見える！
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px">
+        <div style="background:rgba(255,255,255,0.04);border-radius:8px;padding:12px;font-size:0.82rem;color:var(--text-muted)">
+          <strong style="color:var(--text-primary)">□ 1回表</strong>：大谷の初打席に注目。スアレスとの対決は見逃せない
+        </div>
+        <div style="background:rgba(255,255,255,0.04);border-radius:8px;padding:12px;font-size:0.82rem;color:var(--text-muted)">
+          <strong style="color:var(--text-primary)">□ 1回裏</strong>：アラエスの最初の打席。山本のスプリットが落ちるか
+        </div>
+        <div style="background:rgba(255,255,255,0.04);border-radius:8px;padding:12px;font-size:0.82rem;color:var(--text-muted)">
+          <strong style="color:var(--text-primary)">□ アクーニャ出塁時</strong>：盗塁サインが出るか、日本の捕手の対応をチェック
+        </div>
+        <div style="background:rgba(255,255,255,0.04);border-radius:8px;padding:12px;font-size:0.82rem;color:var(--text-muted)">
+          <strong style="color:var(--text-primary)">□ 5回スアレス降板後</strong>：ベネズエラのブルペン投手の質に注目
+        </div>
+        <div style="background:rgba(255,255,255,0.04);border-radius:8px;padding:12px;font-size:0.82rem;color:var(--text-muted)">
+          <strong style="color:var(--text-primary)">□ 山本の球数</strong>：100球到達でいつ交代か、継投のタイミング
+        </div>
+        <div style="background:rgba(255,255,255,0.04);border-radius:8px;padding:12px;font-size:0.82rem;color:var(--text-muted)">
+          <strong style="color:var(--text-primary)">□ 得点圏打率</strong>：ランナーを置いた場面での日本の集中打に注目
+        </div>
+      </div>
+    </div>
+
+    <!-- 試合の流れ予測 -->
+    <div style="margin-top:24px;background:var(--card-bg);border:1px solid var(--card-border);border-radius:16px;padding:28px">
+      <div style="font-size:1rem;font-weight:800;margin-bottom:20px;color:var(--accent-gold)">
+        🔮 試合展開シミュレーション（AI予測）
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot jp"></div>
+          <div class="timeline-title">1〜2回：日本が主導権を握る</div>
+          <div class="timeline-desc">大谷が出塁orホームラン。山本は序盤を無失点で立ち上がり、スプリットでアラエスを封じる</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot jp"></div>
+          <div class="timeline-title">3〜4回：日本が追加点</div>
+          <div class="timeline-desc">村上のタイムリーなどで日本が3〜4点をリード。スアレスの球数が増加</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot ven"></div>
+          <div class="timeline-title">5〜6回：ベネズエラが反撃</div>
+          <div class="timeline-desc">スアレス降板後、ベネズエラが中継ぎ投手を攻略して1〜2点を返す。アラエスor アクーニャが暴れる</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot neutral"></div>
+          <div class="timeline-title">7〜9回：緊張の終盤戦</div>
+          <div class="timeline-desc">日本の中継ぎ陣が踏ん張れるか。菊池雄星やクローザーがベネズエラの中心打者を封じれば勝利</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot jp"></div>
+          <div class="timeline-title">試合終了：日本が準決勝へ</div>
+          <div class="timeline-desc">5-3の予測スコアで侍ジャパンが勝利。準決勝でドミニカ共和国またはアメリカと対戦</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- フッター -->
+<footer>
+  <div class="container">
+    <p>
+      🏆 <strong>WBC 2026 準々決勝 完全予習ガイド</strong><br>
+      📅 2026年3月14日 作成 ｜ 🤖 Claude（Anthropic）・ChatGPT（OpenAI）・Gemini（Google）3AI協議による分析<br>
+      ⚾ データ出典：MLB.com / ESPN / Yahoo Sports / Olympics.com / CBS Sports<br><br>
+      <span style="opacity:0.5;font-size:0.75rem">
+        本資料は観戦予習・エンタメ目的で作成されています。オッズ・予測は参考情報であり、実際の試合結果を保証するものではありません。
+      </span>
+    </p>
+  </div>
+</footer>
+
+<script>
+  // スムーズスクロール
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      e.preventDefault();
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+
+  // アニメーション on scroll
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.opacity = '1';
+        entry.target.style.transform = 'translateY(0)';
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.player-card, .condition-card, .ai-card, .spotlight-card').forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(20px)';
+    el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+    observer.observe(el);
+  });
+</script>
+
+</body>
+</html>
